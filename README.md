@@ -23,12 +23,13 @@ Apex Teleop XR is a client for PICO and Meta Quest device that enables robot tel
 
 [`Download → `](https://github.com/Gento-Teleoperation-Apex/KernelMind_Apex_VR_Apk/releases)
 
-[`Documents → `](https://gento-teleoperation-apex.github.io/Apex_doc_center/en/xr-teleop/)
+[`Documents → `](https://gento-teleoperation-apex.github.io/Apex_doc_center/en/xr-teleop)
 
 - [Meta Quest App Installation](https://gento-teleoperation-apex.github.io/Apex_doc_center/en/xr-teleop/meta-app-installation)
 - [Meta Quest User Manual](https://gento-teleoperation-apex.github.io/Apex_doc_center/en/xr-teleop/meta)
 - [PICO App Installation](https://gento-teleoperation-apex.github.io/Apex_doc_center/en/xr-teleop/pico-app-installation)
 - [PICO User Manual](https://gento-teleoperation-apex.github.io/Apex_doc_center/en/xr-teleop/pico)
+- [Apex XR Data Interface](https://gento-teleoperation-apex.github.io/Apex_doc_center/en/xr-teleop/data-interface)
 - [Privacy Policy](https://gento-teleoperation-apex.github.io/Apex_doc_center/en/xr-teleop/privacy-policy)
 
 [`XR Configurator → `](https://gento-teleoperation-apex.github.io/Apex_doc_center/en/tools/xr_configurator/)
